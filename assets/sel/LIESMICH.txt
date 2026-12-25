@@ -1,0 +1,20 @@
+Hier kommen die Bilder für "sel" hinein. Jede Datei als .webp oder .png, genau mit diesem Namen (Groß- und Kleinschreibung beachten):
+
+Sylra.webp                 Sylra Portrait
+Kael.webp                  Kael Portrait
+Brom.webp                  Brom Portrait
+Nyx.webp                   Nyx Portrait
+Nova.webp                  Nova Portrait
+Root.webp                  Root Portrait
+Nero.webp                  Nero Portrait
+Jelly.webp                 Jelly Portrait
+Mael.webp                  Mael Portrait
+Merana.webp                Merana Portrait
+Varo.webp                  Varo Portrait
+Hedi.webp                  Hedi Portrait
+Raika.webp                 Raika Portrait
+Koro.webp                  Koro Portrait
+Dealer.webp                Dealer Portrait
+Kenta.webp                 Kenta Portrait
+
+Details zu Größe und Motiv: GRAFIK_BRIEF.md im Hauptordner.

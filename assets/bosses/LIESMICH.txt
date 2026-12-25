@@ -1,0 +1,13 @@
+Hier kommen die Bilder für "bosses" hinein. Jede Datei als .webp oder .png, genau mit diesem Namen (Groß- und Kleinschreibung beachten):
+
+urwurzel.webp              Urwurzel, das Herz der Grotte
+gallertkoenig.webp         Der Gallertkönig
+boreas.webp                Boreas, der Froststurm
+umbra.webp                 Umbra, die Schattenkönigin
+urwurzel_2.webp            Urwurzel, das Herz der Grotte, Phase 2  (optional)
+gallertkoenig_2.webp       Der Gallertkönig, Phase 2  (optional)
+boreas_2.webp              Boreas, der Froststurm, Phase 2  (optional)
+umbra_2.webp               Umbra, die Schattenkönigin, Phase 2  (optional)
+umbra_3.webp               Umbra, die Schattenkönigin, Phase 3  (optional)
+
+Details zu Größe und Motiv: GRAFIK_BRIEF.md im Hauptordner.

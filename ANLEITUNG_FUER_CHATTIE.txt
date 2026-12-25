@@ -1,0 +1,12 @@
+Hallo Chattie, ich habe ein Spiel ("Showdown Verlies") gebaut, dem nur noch Grafiken fehlen.
+Alles Wichtige steht in GRAFIK_BRIEF.md: Dateinamen, Größen, Stil und eine Beschreibung für jedes Bild.
+
+So gehen wir vor:
+1. Fang mit Varo an (Datei heroes/Varo): Ganzkörper-Chibi, schaut nach rechts, keine Waffe in den Händen,
+   auf einfarbig pinkem Hintergrund (#FF00FF). Zeig mir das Bild. Wenn es passt, ist es unsere Stilreferenz.
+2. Danach alle anderen Helden, dann Gegner, dann Bosse, dann Waffen, Portraits und den Rest.
+   Du darfst mehrere Figuren auf einen Bogen setzen (gleicher Hintergrund, viel Abstand, Reihenfolge wie in der Tabelle,
+   Zeile für Zeile). Ich zerschneide den Bogen danach selbst.
+3. Immer nur das Motiv: keine Schrift, kein Rahmen, kein Boden, kein Schatten (nur die Portraits bekommen ein Namensschild).
+4. Bleib bei exakt demselben Stil wie die schon vorhandenen Cards-Showdown-Figuren (ich hänge ein paar Beispiele an).
+5. Die Bodenkacheln (tiles/*) und die Deko (deko/*) sind schon fertig, die musst du nicht machen.

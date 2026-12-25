@@ -1,0 +1,6 @@
+Hier kommen die Bilder für "obj" hinein. Jede Datei als .webp oder .png, genau mit diesem Namen (Groß- und Kleinschreibung beachten):
+
+gold.webp                  Goldmünze
+heart.webp                 Herz
+
+Details zu Größe und Motiv: GRAFIK_BRIEF.md im Hauptordner.

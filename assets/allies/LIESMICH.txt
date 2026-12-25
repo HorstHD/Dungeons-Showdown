@@ -1,0 +1,6 @@
+Hier kommen die Bilder für "allies" hinein. Jede Datei als .webp oder .png, genau mit diesem Namen (Groß- und Kleinschreibung beachten):
+
+qualle.webp                Qualle (Verbündete)  (optional)
+muddy.webp                 Muddy (Schlamm-Golem)  (optional)
+
+Details zu Größe und Motiv: GRAFIK_BRIEF.md im Hauptordner.

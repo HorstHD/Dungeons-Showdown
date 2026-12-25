@@ -1,0 +1,13 @@
+Hier kommen die Bilder für "weapons" hinein. Jede Datei als .webp oder .png, genau mit diesem Namen (Groß- und Kleinschreibung beachten):
+
+sword.webp                 Schwert
+bow.webp                   Bogen
+staff.webp                 Stab
+snow.webp                  Eisstab
+hammer.webp                Hammer
+dagger.webp                Dolch
+orb.webp                   Blitzkugel
+cards.webp                 Karten
+anchor.webp                Anker
+
+Details zu Größe und Motiv: GRAFIK_BRIEF.md im Hauptordner.

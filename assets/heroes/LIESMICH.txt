@@ -1,0 +1,20 @@
+Hier kommen die Bilder für "heroes" hinein. Jede Datei als .webp oder .png, genau mit diesem Namen (Groß- und Kleinschreibung beachten):
+
+Sylra.webp                 Sylra
+Kael.webp                  Kael
+Brom.webp                  Brom
+Nyx.webp                   Nyx
+Nova.webp                  Nova
+Root.webp                  Root
+Nero.webp                  Nero
+Jelly.webp                 Jelly
+Mael.webp                  Mael
+Merana.webp                Merana
+Varo.webp                  Varo
+Hedi.webp                  Hedi
+Raika.webp                 Raika
+Koro.webp                  Koro
+Dealer.webp                Dealer
+Kenta.webp                 Kenta
+
+Details zu Größe und Motiv: GRAFIK_BRIEF.md im Hauptordner.

@@ -1,0 +1,2 @@
+Alle Bilder des Spiels liegen hier. Schon drin: tiles/ (Böden), deko/ (Bäume, Säulen, Mauern), streifen/ (Übergänge).
+Neue Bilder in den passenden Unterordner legen, die Namen stehen in der LIESMICH.txt des jeweiligen Ordners und in ../GRAFIK_BRIEF.md.

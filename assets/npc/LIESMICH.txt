@@ -1,0 +1,9 @@
+Hier kommen die Bilder für "npc" hinein. Jede Datei als .webp oder .png, genau mit diesem Namen (Groß- und Kleinschreibung beachten):
+
+shop.webp                  Händler
+forge.webp                 Schmiede
+altar.webp                 Altar
+event.webp                 Schrein
+rest.webp                  Rastplatz
+
+Details zu Größe und Motiv: GRAFIK_BRIEF.md im Hauptordner.
